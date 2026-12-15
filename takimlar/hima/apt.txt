@@ -2,3 +2,4 @@
 # Sürümü kartta `apt-cache policy paket` komutuyla görebilirsiniz. Gerekmiyorsa dosyayı boş bırakın.
 # Örnek:
 # zbar-tools=0.23.92-4build2
+kernel-module-uvcvideo-6.12.24-ti=6.12.24+git1317499+53c028f880-r0

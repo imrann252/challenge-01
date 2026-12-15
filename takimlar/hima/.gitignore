@@ -1,0 +1,9 @@
+# kurulum.sh'ın açtığı model paketi ve yerel çıktılar repoya girmez
+model/model/
+model/artifacts/
+model/param.yaml
+model/config.yaml
+model/dataset.yaml
+model/run.log
+cikti/
+__pycache__/

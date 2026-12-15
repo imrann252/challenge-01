@@ -1,0 +1,17 @@
+{
+  "_aciklama": "Model ayarları. Paket kurulum.sh ile açılır. Ön işleme ayarları param.yaml'dan okunur (BGR, 0-255, sol üst köşeye letterbox). tur: yolox | yolo | hazir (boşsa otomatik). arac_siniflari: 'otomatik', 'hepsi' ya da [sınıf numaraları].",
+  "dosya": "model/model.onnx",
+  "tur": "hazir",
+  "arac_siniflari": "hepsi",
+  "artifacts": "artifacts",
+  "takip": {
+    "yuksek_esik": 0.5,
+    "yeni_iz_esigi": 0.6,
+    "dusuk_esik": 0.1
+  },
+  "_aciklama_takip": "Takipçi eşikleri bu modelin puanlarına göre test setinde seçildi. Model değişirse yeniden ayarlanmalı.",
+  "takip_parcali": {
+    "yuksek_esik": 0.6,
+    "yeni_iz_esigi": 0.7
+  }
+}
